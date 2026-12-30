@@ -23,7 +23,7 @@ c6s login --provider google
 Install the macOS app with:
 
 ```sh
-brew install --cask c6shq/tap/cerberus
+brew install --cask c6shq/tap/c6s
 ```
 
 ## Principles
