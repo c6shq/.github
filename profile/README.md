@@ -1,44 +1,50 @@
-# c6s — Cerberus
+# c6s
 
-Secure secret access and human approval for AI agents.
+**Your agents ask. You decide.**
 
-c6s keeps secret values inside an encrypted vault while agents work with stable
-references, scoped requests, and explicit approvals. Cerberus is the trusted-device
-experience for reviewing access and controlling enrolled devices.
+[c6s](https://c6svault.com) is a password manager. It keeps your passwords and keys
+encrypted. When a script or an AI agent needs one, your iPhone shows exactly what it will
+run, and you approve it once.
 
-## Get started
+## How a request works
 
-| Surface | Purpose | Availability |
+1. **Something needs a secret.** Your script asks through the c6s command line tool. It
+   names the secret, never the value.
+2. **Your iPhone shows the details.** You see the full command, the folder, the computer
+   and which secrets it would get.
+3. **It runs once.** Approve, and that exact command gets those secrets one time. Deny,
+   and nothing happens.
+
+c6s also holds logins, one-time codes, SSH keys, notes and files, shares a copy of an item
+by link, and has vaults for organizations. Items are encrypted before they leave your
+device, and our server can't open them.
+
+## Get c6s
+
+c6s is in beta and free, and new accounts need an invitation for now. Start with the
+iPhone: it holds your vault and approves everything else.
+
+| | Install | Needs |
 | --- | --- | --- |
-| [c6s CLI](https://docs.c6s.app/cli) | Find secrets, create requests, and run approved actions | Private beta |
-| Cerberus for macOS | Manage the vault and review agent activity | Private beta |
-| Cerberus for iOS | Approve requests and manage trusted devices | TestFlight beta |
-| [Agent skills](https://github.com/c6svault/skills) | Codex and Claude Code workflows for c6s | Public preview |
+| iPhone | [TestFlight](https://testflight.apple.com/join/mGC5A6fv) | iOS 17, and iOS 26 for organization vaults |
+| Mac | `brew install --cask c6svault/tap/c6s` | macOS 14 |
+| Command line | `brew install c6svault/tap/c6s-cli` | Apple silicon Mac with macOS 14. [Ubuntu](https://github.com/c6svault/cli#install) is a preview |
+| Claude Code and Codex | [c6s skills](https://github.com/c6svault/skills#install) | The command line tool |
 
-```sh
-brew install c6svault/tap/c6s
-c6s login --provider google
-```
+## Repositories
 
-Install the macOS app with:
+| Repository | What it is |
+| --- | --- |
+| [cli](https://github.com/c6svault/cli) | The command line tool (GPL-3.0) |
+| [relay](https://github.com/c6svault/relay) | The server part that carries requests and sealed results (AGPL-3.0) |
+| [skills](https://github.com/c6svault/skills) | Skills for Claude Code and Codex (MIT) |
+| [homebrew-tap](https://github.com/c6svault/homebrew-tap) | Homebrew packages (MIT) |
+| [feedback](https://github.com/c6svault/feedback) | Bug reports, ideas and questions |
 
-```sh
-brew install --cask c6svault/tap/c6s
-```
+The source of the apps and the rest of the server isn't public.
 
-## Principles
+## Help
 
-- Secret values are encrypted before synchronization.
-- Agents request narrowly scoped access instead of receiving a whole vault.
-- Approval happens on a trusted human-controlled device.
-- Logs and interfaces identify secrets by metadata, never by plaintext value.
-- Offline work is supported and reconciled conservatively when connectivity returns.
-
-## Community
-
-- Read the [documentation](https://docs.c6s.app)
-- Report a bug or suggest a feature in [c6svault/feedback](https://github.com/c6svault/feedback/issues)
-- Review public packages in [c6svault/homebrew-tap](https://github.com/c6svault/homebrew-tap)
-- Report security vulnerabilities privately using the process in our [security policy](https://github.com/c6svault/.github/blob/main/SECURITY.md)
-
-Product source and security-sensitive implementation details remain private during the beta.
+Ask or report a bug in [feedback](https://github.com/c6svault/feedback/issues/new/choose).
+Report a vulnerability [privately](https://github.com/c6svault/.github/blob/main/SECURITY.md),
+never in a public issue.
