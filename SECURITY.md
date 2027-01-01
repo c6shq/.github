@@ -2,7 +2,7 @@
 
 Please do not report suspected vulnerabilities in a public issue or discussion.
 
-Open a [private vulnerability report](https://github.com/c6shq/feedback/security/advisories/new)
+Open a [private vulnerability report](https://github.com/c6svault/feedback/security/advisories/new)
 with:
 
 - the affected c6s or Cerberus surface and version;
