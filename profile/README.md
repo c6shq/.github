@@ -21,8 +21,8 @@ device, and our server can't open them.
 
 ## Get c6s
 
-c6s is in beta and free. Accounts and the iPhone app are by invitation for now. Start with the
-iPhone: it holds your vault and approves everything else.
+c6s is in beta and free, and anyone can create an account. Start with the iPhone: it holds your
+vault and approves everything else. The iPhone app comes by an invitation mail for now.
 
 | | Install | Needs |
 | --- | --- | --- |
