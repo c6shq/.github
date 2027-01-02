@@ -35,13 +35,16 @@ vault and approves everything else. The iPhone app comes by an invitation mail f
 
 | Repository | What it is |
 | --- | --- |
+| [ios](https://github.com/c6svault/ios) | The iPhone app (GPL-3.0) |
+| [android](https://github.com/c6svault/android) | The Android app, in development (GPL-3.0) |
 | [cli](https://github.com/c6svault/cli) | The command line tool (GPL-3.0) |
 | [relay](https://github.com/c6svault/relay) | The server part that carries requests and sealed results (AGPL-3.0) |
+| [web](https://github.com/c6svault/web) | The website and the web app (AGPL-3.0) |
 | [skills](https://github.com/c6svault/skills) | Skills for Claude Code and Codex (MIT) |
 | [homebrew-tap](https://github.com/c6svault/homebrew-tap) | Homebrew packages (MIT) |
 | [feedback](https://github.com/c6svault/feedback) | Bug reports, ideas and questions |
 
-The source of the apps and the rest of the server isn't public.
+The source of the Mac app and the rest of the server isn't public.
 
 ## Help
 
