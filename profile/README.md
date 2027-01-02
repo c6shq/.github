@@ -35,7 +35,7 @@ vault and approves everything else. The iPhone app comes by an invitation mail f
 
 | Repository | What it is |
 | --- | --- |
-| [ios](https://github.com/c6svault/ios) | The iPhone app (GPL-3.0) |
+| [apple](https://github.com/c6svault/apple) | The iPhone app (GPL-3.0) |
 | [android](https://github.com/c6svault/android) | The Android app, in development (GPL-3.0) |
 | [cli](https://github.com/c6svault/cli) | The command line tool (GPL-3.0) |
 | [relay](https://github.com/c6svault/relay) | The server part that carries requests and sealed results (AGPL-3.0) |
