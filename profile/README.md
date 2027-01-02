@@ -21,12 +21,12 @@ device, and our server can't open them.
 
 ## Get c6s
 
-c6s is in beta and free, and new accounts need an invitation for now. Start with the
+c6s is in beta and free. Accounts and the iPhone app are by invitation for now. Start with the
 iPhone: it holds your vault and approves everything else.
 
 | | Install | Needs |
 | --- | --- | --- |
-| iPhone | [TestFlight](https://testflight.apple.com/join/mGC5A6fv) | iOS 17, and iOS 26 for organization vaults |
+| iPhone | TestFlight, by invitation mail | iOS 17, and iOS 26 for organization vaults |
 | Mac | `brew install --cask c6svault/tap/c6s-app` | macOS 14 |
 | Command line | `brew install c6svault/tap/c6s` | Apple silicon Mac with macOS 14. [Ubuntu](https://github.com/c6svault/cli#install) is a preview |
 | Claude Code and Codex | [c6s skills](https://github.com/c6svault/skills#install) | The command line tool |
